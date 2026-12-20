@@ -1,0 +1,3 @@
+[submodule "refs/bible3"]
+	path = refs/bible3
+	url = https://github.com/robertpelloni/bible3.git

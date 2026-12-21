@@ -89,6 +89,19 @@ as superseded history, not erased. The plan's substance —
 transformation rule, future setting, guardrails — is
 unchanged, and no built content is touched.
 
+**Program-wide length ruling (Robert, Dec 21, 2026 ~07:01
+EST, verbatim): "great apply shorter rule to all bible2-4
+works and other builds, make them all shorter"** — the
+shorter/tiered principle governs this plan's production:
+minor book-units at the short band (~400–800 words), major
+book-units up to the halved band (~750–1,500 words);
+intensity over sprawl. Recorded here as this work's
+production standard, superseding any longer length
+assumption in this plan. (Completed and published works —
+bible2, bible3 treatment — are not touched by this
+application; their shortening is Robert's separate decision,
+held at main.)
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

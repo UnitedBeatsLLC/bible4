@@ -54,6 +54,12 @@ terms: extremely modern, set in the future, with the NNT
 layer in the work — all inside the plan's recorded rule and
 guardrails, which stand.
 
+**Addendum to the definition (Robert, Dec 21, 2026 ~06:24
+EST, verbatim): "stories have robots and flying cars etc in
+bible4"** — bible4's future setting includes robots, flying
+cars, and the like. Part of the governing definition; the
+plan's transformation rule carries it when generation runs.
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

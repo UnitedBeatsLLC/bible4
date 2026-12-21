@@ -60,6 +60,21 @@ bible4"** — bible4's future setting includes robots, flying
 cars, and the like. Part of the governing definition; the
 plan's transformation rule carries it when generation runs.
 
+**Multiplier ruling applied (Robert, Dec 21, 2026 ~06:32
+EST, verbatim): "one trillion/10000x same thing in spirit,
+make it 1,000,000x MORE everywhere."** The trillion and the
+10000x figures are the same thing in spirit (intensity
+language, per Robert's standing multiplier rule), and every
+stated intensity multiplier rises by a factor of 1,000,000.
+**Resulting figures for bible4: the governing definition's
+"one trillion times" now stands at one quintillion times
+(10^18), and the x10000 shorthand at 10,000,000,000x (ten
+billion x).** Both earlier figures remain as written in the
+record above, as the path taken. The definition's substance
+— the transformation rule, the future setting with robots
+and flying cars, the guardrails — is unchanged, and no built
+content is touched.
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

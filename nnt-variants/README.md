@@ -28,7 +28,7 @@ christocentric-wisdom-framework repo. Nothing in bible2 is
 re-based on these files; bible2's corpus and registry do not
 draw on them. This folder is a record, not an input.
 
-In bible4 (**2holy4u**) these variants ride as reference
+In bible4 (**The Holiest Bible 4: 2HOLY4U**) these variants ride as reference
 material behind the staging firewall: the project remains
 staged, openly parodic, and no content is generated from
 them.

@@ -1,7 +1,7 @@
-# bible4 — The Holiest Bible 4 (working title)
+# bible4 — 2 Holy 4 U
 
-**The Holiest Bible 4** (working title — Robert renames it later) is
-**bible4**: based on **bible3** (robertpelloni/bible3, *The Holiest
+**2 Holy 4 U** is **bible4** (renamed by Robert on Dec 20,
+2026; formerly *The Holiest Bible 4*, a working title): based on **bible3** (robertpelloni/bible3, *The Holiest
 Bible 3*), at **one trillion times** — 1,000,000,000,000x.
 
 The intensification ladder so far:
@@ -11,7 +11,7 @@ The intensification ladder so far:
 | bible2 / The Holier Bible | 1x generation (bible2.5 retrofit at 1,000x) |
 | bible2.5 | 1,000x |
 | bible3 / The Holiest Bible 3 | 10,000x |
-| **bible4 / The Holiest Bible 4** | **1,000,000,000,000x (one trillion times)** |
+| **bible4 / 2 Holy 4 U** | **1,000,000,000,000x (one trillion times)** |
 
 ## The concept (Robert's words, Dec 19, 2026)
 

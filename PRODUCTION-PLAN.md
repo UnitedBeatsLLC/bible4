@@ -16,6 +16,24 @@ each book is verified as it lands, and the work is released
 and published (full text, labeled parody) only when the whole
 work completes — never ahead of completion.
 
+## Canon definition (Robert, Dec 21, 2026)
+
+Robert's definition of what bible4 IS (main chat, Dec 21, 2026
+~05:36 EST, verbatim): **"bible4 = bible3 x 10000"** — bible3
+amplified 10,000×. It continues the chain he set the same
+morning: bible2.5 = bible2 generated at 1,000×; bible3 =
+bible2.5 x NNT; bible4 = bible3 x 10000. Per his standing rule
+(Dec 20, 2026), the multipliers are intensity language ("a lot
+more"), not literal specs. Recorded as his canon definition
+of the work's identity; the production plan below — 66 books
+retold from bible3 under the recorded transformation rule,
+parody header on every file, bible3 source named — stands as
+written. One descriptor note, flagged rather than harmonized:
+the plan's phrase "the trillion register" descends from the
+Dec 19, 2026 concept's own figure; this definition now governs
+the work's identity, and the plan text keeps the older phrase
+as its history until Robert rules otherwise.
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

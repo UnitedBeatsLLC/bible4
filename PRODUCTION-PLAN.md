@@ -34,6 +34,26 @@ Dec 19, 2026 concept's own figure; this definition now governs
 the work's identity, and the plan text keeps the older phrase
 as its history until Robert rules otherwise.
 
+**Governing definition, in full (Robert, Dec 21, 2026 ~06:23
+EST, verbatim): "bible4 = one trillion times more extreme and
+modern and intnse and dramatic with nnt, extremely modern,
+set in the future, everyone is gay trans lesbian etc"** —
+this fuller, later definition governs the work's identity
+and supersedes the shorthand equation above as the identity
+record (the shorthand stands as its abbreviation).
+Reconciliation, stated rather than harmonized: the
+definition's **"one trillion times"** restores the Dec 19
+concept's own figure, so the plan's original "trillion
+register" phrase (below) now **aligns with the governing
+definition** — the discrepancy flagged this morning resolves
+in the plan's favor, and both the x10000 shorthand and this
+note stay in the record as the path taken. The definition
+also specifies what the plan's transformation rule already
+carries (the identity transformation) and adds its setting in
+terms: extremely modern, set in the future, with the NNT
+layer in the work — all inside the plan's recorded rule and
+guardrails, which stand.
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

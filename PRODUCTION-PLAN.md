@@ -75,6 +75,20 @@ record above, as the path taken. The definition's substance
 and flying cars, the guardrails — is unchanged, and no built
 content is touched.
 
+**Correction — multiplier figures (Robert, Dec 21, 2026
+~06:39 EST, verbatim): "no idont want them multiplied
+again, bible2.5 = 1000x bible3= 10x more (slightly more)
+bible4 = 1million x more (a LOT more)."** This correction
+supersedes the multiplier application above. The corrected
+ladder: bible2.5 = 1000x; bible3 = 10x more than bible2.5
+("slightly more"); **bible4 = 1,000,000x more than bible3
+("a LOT more")** — the relative step Robert stated, now
+this work's recorded figure. The raised figures (one
+quintillion times; ten billion x) stand in the record above
+as superseded history, not erased. The plan's substance —
+transformation rule, future setting, guardrails — is
+unchanged, and no built content is touched.
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

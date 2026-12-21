@@ -1,0 +1,60 @@
+# PRODUCTION PLAN — The Holiest Bible 4: 2HOLY4U
+
+**Generation AUTHORIZED** by Robert (main chat, Dec 21, 2026
+~04:18 EST): "please gen all bible2-4 content and spinoffs."
+This plan stages that generation into the holy-books program.
+Until this date the work was a staged concept; the concept and
+its guardrails (README, BUILDER-PROMPT) stand unchanged.
+
+## Slot in the program
+
+The ladder order of record holds: Quran → the short canons
+(Tao Te Ching, Dhammapada, Bhagavad Gita, Analects) → **bible4**
+→ the mid shelf (Upanishads, Ramayana, Sumerian corpus) →
+Homer → the giants. bible4 generates when its slot arrives;
+each book is verified as it lands, and the work is released
+and published (full text, labeled parody) only when the whole
+work completes — never ahead of completion.
+
+## The work
+
+66 books, canonical order, retold from **bible3** under this
+work's recorded transformation rule (README): bible3 at the
+trillion register, everyone gay and also transgender (all men
+trans lesbians, all women flamboyant homosexual men), the gay
+frogs, fully automated luxury gay space communism. One file
+per book under `books/`, each carrying on its face:
+
+- the parody header (this is parody; it claims no scripture
+  fidelity — the §3 fence stands: the disciplined corpora are
+  not edited from here);
+- the source chapter it retells (bible3 chapter, by number);
+- the retelling itself, whole-book scale, keeping the source
+  chapter's events and structure legible through the
+  transformation — the joke is the transformation, and it only
+  lands if the underlying book is recognizable.
+
+Front matter (the concept stated plainly, the transformation
+rule, the guardrails) and back matter (a per-book source map)
+close the work, on the bible3 volume's pattern.
+
+## Guardrails (in force, from the staging)
+
+- Parody, openly labeled, on every file and on the release.
+- "Sexy" applies only to adult characters in adult contexts.
+- No sexual content involving minors, ever.
+- bible3 is the input; bible2's corpus is never edited from
+  here, and nothing in this work is cited as corpus text.
+
+## Spinoffs staged with it
+
+- **bible5 — trinitrilogy REVELATIONZ: jesus vs goku**
+  (robertpelloni/bible5): generation authorized by the same
+  directive; its slot follows bible4 (it works bible4's
+  register on Revelation alone).
+- **bible2.5 as a standalone work**: flagged to main for a
+  scope ruling — the ROADMAP names the material (Colossians
+  onward + the R1–R7 retrofits at the 1,000x register, all of
+  it currently folded into bible2); whether the standalone
+  work is that material extracted, or a fresh generation, is
+  Robert's call, not this plan's.

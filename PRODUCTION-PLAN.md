@@ -115,6 +115,19 @@ order, the primitive mappings, kept disagreements and
 silences, and the apparatus/trivia substance all survive
 condensation.
 
+**Method ruling (Robert, Dec 21, 2026 ~07:02 EST,
+verbatim): "rewrite from primitives to be as short as
+possible without losing most important stuff"** — texts
+are (re)written FROM the primitives (the primitive
+reductions are the source each rendering derives from) at
+maximal condensation: as short as possible while keeping
+the most important material. "Most important" = the
+load-bearing substance (events/order, mappings, kept
+disagreements, core apparatus); what condenses out is the
+less-important remainder, not only padding. This is a
+stronger cut than the condensation refinement above and
+governs where the two differ.
+
 ## The work
 
 66 books, canonical order, retold from **bible3** under this

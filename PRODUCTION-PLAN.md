@@ -1,4 +1,4 @@
-# PRODUCTION PLAN — The Holiest Bible 4: 2HOLY4U
+# PRODUCTION PLAN — The Holierest Bible 4: 2HOLY4U
 
 **Generation AUTHORIZED** by Robert (main chat, Dec 21, 2026
 ~04:18 EST): "please gen all bible2-4 content and spinoffs."

@@ -1,6 +1,6 @@
-# bible4 — The Holiest Bible 4: 2HOLY4U
+# bible4 — The Holierest Bible 4: 2HOLY4U
 
-**The Holiest Bible 4: 2HOLY4U** is **bible4** (Robert's final naming,
+**The Holierest Bible 4: 2HOLY4U** is **bible4** (Robert's final naming,
 Dec 20, 2026; the name's path: *The Holiest Bible 4*, a working
 title, then *2 Holy 4 U*, then *2holy4u*, then this): based on **bible3** (robertpelloni/bible3, *The Holiest
 Bible 3*), at **one trillion times** — 1,000,000,000,000x.
@@ -12,7 +12,7 @@ The intensification ladder so far:
 | bible2 / The Holier Bible | 1x generation (bible2.5 retrofit at 1,000x) |
 | bible2.5 | 1,000x |
 | bible3 / The Holiest Bible 3 | 10,000x |
-| **bible4 / The Holiest Bible 4: 2HOLY4U** | **1,000,000,000,000x (one trillion times)** |
+| **bible4 / The Holierest Bible 4: 2HOLY4U** | **1,000,000,000,000x (one trillion times)** |
 
 ## The concept (Robert's words, Dec 19, 2026)
 
@@ -78,3 +78,5 @@ builder prompt (`BUILDER-PROMPT.md`, `prompts.txt`), nothing built.
 **No build / mass-production cycle has run for bible4.** The pin above
 was verified against the live upstream HEAD at staging time and read
 back after the push with zero mismatches.
+
+**Title correction (Dec 21, 2026):** Robert ruled the title "The Holierest Bible 4: 2HOLY4U" (Holierest, not Holiest), superseding the Dec 20, 2026 final form. The naming path now runs: *The Holiest Bible 4* → *2 Holy 4 U* → *2holy4u* → *The Holiest Bible 4: 2HOLY4U* → **The Holierest Bible 4: 2HOLY4U** (Dec 21, 2026).

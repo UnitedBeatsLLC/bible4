@@ -1,5 +1,33 @@
 # bible4 — The Holierest Bible 4: 2HOLY4U
 
+## Current status (Dec 29, 2026 — documentation rewrite)
+
+**STAGED — a concept and a production plan; no text
+generated.** Generation is authorized (Dec 21, 2026) and
+queued **third** in the family's ladder order, after the
+Quran and the short canons. `PRODUCTION-PLAN.md` governs:
+66 books retold from bible3 under the transformation rule,
+front/back matter on the bible3 pattern, release as *The
+Holierest Bible 4: 2HOLY4U* + full-text publication only on
+completion. Presentation page:
+https://robertpelloni.com/bible4/ — print editions are on
+HOLD until revenue/lift.
+
+**Corrected ladder (Robert's correction, Dec 21, 2026):**
+bible2.5 = 1000×; bible3 = 10× more than 2.5; **bible4 =
+1,000,000× more than bible3** ("a LOT more"). The figures
+are intensity language, never literal specs. The ladder
+table in the founding text below still shows the brief
+superseded state (bible3 at 10,000×, bible4 at one trillion)
+and stands as the historical record of the path taken; the
+figures in this block govern.
+
+A work of United Beats Technology Company (United Beats
+LLC). By Robert Pelloni.
+
+---
+
+
 **The Holierest Bible 4: 2HOLY4U** is **bible4** (Robert's final naming,
 Dec 20, 2026; the name's path: *The Holiest Bible 4*, a working
 title, then *2 Holy 4 U*, then *2holy4u*, then this): based on **bible3** (robertpelloni/bible3, *The Holiest
